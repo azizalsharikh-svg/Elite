@@ -1,0 +1,103 @@
+/*
+  Elite Swim Academy design tokens.
+  Colour and type values are taken from the "Elite Swim Academy" design system
+  (tokens.json / Colors / Typography pages). Spacing and size values follow the
+  token names in that system; their exact numbers could not be exported and are
+  approximated here.
+*/
+:root {
+  /* ---- Colour: grounds ---- */
+  --black: #0a0a0a;
+  --white: #ffffff;
+  --off: #f4f2ee;
+  --idle: #b9b7b2;
+  --skeleton: #eceae5;
+  --sold-out: #e7e5e0;
+  --scrim: rgba(10, 10, 10, 0.72);
+  --photo-ground: #111111;
+  --map-ground: #101214;
+
+  /* ---- Colour: text ---- */
+  --grey: #8a8a8a;   /* muted text on black */
+  --grey-d: #5e5e5e; /* muted text on off / white */
+
+  /* ---- Colour: lines ---- */
+  --line: rgba(255, 255, 255, 0.14);  /* on dark */
+  --line-d: rgba(10, 10, 10, 0.14);   /* on light */
+
+  /* ---- Colour: the one accent ---- */
+  --pool: #00b4c8;
+  --pool-glow: rgba(0, 180, 200, 0.22);
+
+  /* ---- Colour: status ---- */
+  --danger: #c8321e;
+  --danger-tint: #fbece9;
+
+  /* ---- Type families ---- */
+  --font-sans: var(--font-jost), "Jost", system-ui, sans-serif;
+  --font-arabic: var(--font-plex-arabic), "IBM Plex Sans Arabic", system-ui, sans-serif;
+
+  /* ---- Type scale (fluid; the largest size is the design-system value) ---- */
+  --display-hero: clamp(56px, 10.5vw, 128px);
+  --display-season: clamp(56px, 10.5vw, 128px);
+  --display-band: clamp(52px, 10vw, 120px);
+  --display-marquee: clamp(48px, 8.5vw, 104px);
+  --display-stat: clamp(48px, 8.5vw, 104px);
+  --heading-section: clamp(40px, 6vw, 72px);
+  --heading-card: clamp(32px, 4.4vw, 52px);
+  --heading-flow: clamp(30px, 4vw, 40px);
+  --heading-30: 30px;
+  --heading-28: 28px;
+  --heading-22: 22px;
+  --heading-coach: 24px;
+  --body: 17px;
+  --body-flow: 16px;
+  --label: 13px;
+  --label-button: 14px;
+  --label-nav: 14px;
+  --numeral-total: 40px;
+  --numeral-pay: 28px;
+
+  /* ---- Layout & spacing ---- */
+  --wrap-max: 1440px;
+  --gut: clamp(20px, 4vw, 56px);
+  --sec: clamp(72px, 10vw, 144px);
+  --flow-pad: 24px;
+  --stack-gap: 16px;
+  --card-pad: 20px;
+
+  /* ---- Size ---- */
+  --tap-min: 44px;
+  --btn-h: 56px;
+  --field-h: 56px;
+  --icon: 22px;
+  --nav-h: 72px;
+
+  /* ---- Shape ---- */
+  --radius-none: 0;
+  --hairline: 1px;
+  --ring: 2px;
+
+  /* ---- Shadows: floating layers only ---- */
+  --shadow-fab: 0 10px 30px rgba(10, 10, 10, 0.35);
+  --shadow-toast: 0 12px 32px rgba(10, 10, 10, 0.3);
+  --shadow-sheet: 0 -16px 48px rgba(10, 10, 10, 0.35);
+  --shadow-pop: 0 8px 24px rgba(10, 10, 10, 0.25);
+  --shadow-flow: 0 24px 80px rgba(10, 10, 10, 0.5);
+
+  /* ---- Motion ---- */
+  --out: cubic-bezier(0.22, 1, 0.36, 1);
+  --spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --sx: 1; /* -1 in RTL so motion mirrors */
+
+  /* ---- Breakpoints (for reference; used literally in media queries) ----
+     bp-flow: 720px   the flow becomes a window
+     bp-md:   880px   grids go multi-column
+     bp-nav:  1040px  nav links appear */
+
+  color-scheme: dark;
+}
+
+html[dir="rtl"] {
+  --sx: -1;
+}
